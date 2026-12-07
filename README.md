@@ -15,4 +15,8 @@ My Java Repository
 <br><br>
   I enjoy basketball and anime
   I would try to face challenges head on
+<br><br>
+  <a href="https://1drv.ms" target="_blank" rel="noopener noreferrer">Matrix lab task</a>
+<br><br>
+  <a href="https://1drv.ms/w/c/6e41d26cbf0ab246/IQDmR-hF3oZPTq3G59bwaghcAeuo4mZrdR67Kh7uIiT0_hY?e=gf4ohX" target="_blank" rel="noopener noreferrer">Student grades</a>
 </p>
